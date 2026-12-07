@@ -1,0 +1,15 @@
+# Ambiente virtual Python
+.venv/
+venv/
+ENV/
+
+# Bytecode e cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variáveis de ambiente locais
+.env
+
+# Relatório exclusivo para submissão no repositório bsi-tasks
+relatorio_bsi_tasks/
